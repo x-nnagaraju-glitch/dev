@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Zipcode_Validation</fullName>
+    <active>true</active>
+    <errorConditionFormula>!REGEX( ZX_Home_Zipcode__pc ,&quot;[0-9]*&quot;)</errorConditionFormula>
+    <errorDisplayField>ZX_Home_Zipcode__pc</errorDisplayField>
+    <errorMessage>Please enter a numeric value for the Zip Code</errorMessage>
+</ValidationRule>

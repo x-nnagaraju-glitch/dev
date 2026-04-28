@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_TeleOps__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>INC0627272
+This field is selected by KB Creator if they want to get it approved by LOB.</description>
+    <inlineHelpText>To seek approval from TeleOps LOB</inlineHelpText>
+    <label>TeleOps</label>
+    <type>Checkbox</type>
+</CustomField>

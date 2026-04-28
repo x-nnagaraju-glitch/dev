@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_Item_Category__c</fullName>
+    <inlineHelpText>T2 - Low Value: Easily replaceable, Non-valuable, non-perishable items with a replacement value less than $30.
+
+T3 - Medium Value (standard items): Non-valuable items practical for daily use, typically with a replacement value less than $30 but more than $10.
+
+T4 - High Value (valuables): High-value, irreplaceable documents, or electronics. Items with a replacement value generally exceeding $30</inlineHelpText>
+    <label>Item Category</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>T2</fullName>
+                <default>false</default>
+                <label>T2</label>
+            </value>
+            <value>
+                <fullName>T3</fullName>
+                <default>false</default>
+                <label>T3</label>
+            </value>
+            <value>
+                <fullName>T4</fullName>
+                <default>false</default>
+                <label>T4</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

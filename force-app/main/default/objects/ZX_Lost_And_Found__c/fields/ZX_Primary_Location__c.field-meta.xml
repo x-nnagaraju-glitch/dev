@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_Primary_Location__c</fullName>
+    <description>CRM-276: It store the primary location for Lost &amp; Found item.</description>
+    <label>Primary Location</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Sunset Depot</fullName>
+                <default>false</default>
+                <label>Sunset Depot</label>
+            </value>
+            <value>
+                <fullName>Area 15</fullName>
+                <default>false</default>
+                <label>Area 15</label>
+            </value>
+            <value>
+                <fullName>Bryant Street Depot</fullName>
+                <default>false</default>
+                <label>Bryant Street Depot</label>
+            </value>
+            <value>
+                <fullName>Bayside T1</fullName>
+                <default>false</default>
+                <label>Bayside T1</label>
+            </value>
+            <value>
+                <fullName>Chess</fullName>
+                <default>false</default>
+                <label>Chess</label>
+            </value>
+            <value>
+                <fullName>Resorts World Security Desk</fullName>
+                <default>false</default>
+                <label>Resorts World Security Desk</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

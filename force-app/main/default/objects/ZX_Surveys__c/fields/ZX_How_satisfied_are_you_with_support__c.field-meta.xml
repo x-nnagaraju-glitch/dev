@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_How_satisfied_are_you_with_support__c</fullName>
+    <description>CRM-1351 :Post Support survey question</description>
+    <encryptionScheme>None</encryptionScheme>
+    <label>How satisfied are you with the support?</label>
+    <length>131072</length>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

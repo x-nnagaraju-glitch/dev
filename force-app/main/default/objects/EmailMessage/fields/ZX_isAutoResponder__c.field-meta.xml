@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_isAutoResponder__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>CRM-702: It checks if the email message is an Autoresponder.</description>
+    <label>isAutoResponder</label>
+    <type>Checkbox</type>
+</CustomField>

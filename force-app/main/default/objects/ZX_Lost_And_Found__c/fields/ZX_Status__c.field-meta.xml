@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_Status__c</fullName>
+    <description>CRM-630: It stores status value for Lost and Found Item record.</description>
+    <label>Status</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Open</fullName>
+                <default>false</default>
+                <label>Open</label>
+            </value>
+            <value>
+                <fullName>Pending Pickup</fullName>
+                <default>false</default>
+                <label>Pending Pickup</label>
+            </value>
+            <value>
+                <fullName>Team can dispose of item</fullName>
+                <default>false</default>
+                <label>Team can dispose of item</label>
+            </value>
+            <value>
+                <fullName>Resolved - item returned to rider</fullName>
+                <default>false</default>
+                <label>Resolved - item returned to rider</label>
+            </value>
+            <value>
+                <fullName>Resolved - item disposed</fullName>
+                <default>false</default>
+                <label>Resolved - item disposed</label>
+            </value>
+            <value>
+                <fullName>Resolved</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Resolved</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

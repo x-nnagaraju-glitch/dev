@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_SafetyOps_Knowledge_BaseOps_FlowOrchestrationWorkItem</fullName>
+    <filterScope>Queue</filterScope>
+    <label>SafetyOps BaseOps</label>
+    <queue>ZX_SafetyOps_Knowledge_BaseOps</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

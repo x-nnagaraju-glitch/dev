@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_Restriction</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    NOT($Permission.Bypass_Account_Validation),
+    NOT(ISBLANK(PRIORVALUE(ZX_User_Id__c))),
+    OR(
+        ISCHANGED(Name),
+        ISCHANGED(Phone),
+        ISCHANGED(PersonEmail),
+        ISCHANGED(ZX_User_Id__c),
+        ISCHANGED(ZX_Account_Status__pc),
+        ISCHANGED(ZX_Access_Revocation_Reason__c),
+        ISCHANGED(ZX_Notes__c),
+        ISCHANGED(ZX_Home_Zipcode__pc),
+        ISCHANGED(ZX_Terms_of_Service_Version__pc),
+        ISCHANGED(ZX_Date_agreed_to_Terms_of_Service_P1__pc),
+        ISCHANGED(ZX_Date_Email_Validated__pc),
+        ISCHANGED(ZX_Date_Phone_number_validated__pc),
+        ISCHANGED(ZX_Source_Account_Added_in_Maestro__pc),
+        ISCHANGED(ZX_Date_Account_Updated_in_Maestro__pc),
+        ISCHANGED(ZX_Date_Account_Added_in_Maestro__pc)
+        
+    )
+)</errorConditionFormula>
+    <errorMessage>Editing of accounts with a Maestro ID is not allowed. Please contact your system administrator for further assistance.</errorMessage>
+</ValidationRule>

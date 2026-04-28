@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>qualtrics__All</fullName>
+    <columns>NAME</columns>
+    <columns>qualtrics__Campaign__c</columns>
+    <columns>qualtrics__Contact__c</columns>
+    <columns>qualtrics__Lead__c</columns>
+    <columns>qualtrics__Report__c</columns>
+    <columns>qualtrics__SendSurveyCompleteTimestamp__c</columns>
+    <columns>qualtrics__Survey__c</columns>
+    <columns>qualtrics__Test_Recipient_With_Ed__c</columns>
+    <filterScope>Everything</filterScope>
+    <label>All Surveys</label>
+</ListView>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_Banned_Rider__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>INC0792608 : A way for agents to indicate that a rider&apos;s account has been banned for tracking purposes</description>
+    <inlineHelpText>Indicates that a rider&apos;s account has been banned</inlineHelpText>
+    <label>Banned Rider</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

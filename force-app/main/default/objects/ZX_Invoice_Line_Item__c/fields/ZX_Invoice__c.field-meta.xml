@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_Invoice__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>CRM-897: It is used to relate Invoice Line Item record with Invoice record through lookup relationship.</description>
+    <label>Invoice</label>
+    <referenceTo>ZX_Invoice__c</referenceTo>
+    <relationshipLabel>Invoice Line Items</relationshipLabel>
+    <relationshipName>Invoice_Line_Items</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

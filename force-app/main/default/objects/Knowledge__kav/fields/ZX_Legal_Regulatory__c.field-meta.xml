@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_Legal_Regulatory__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>To seek approval from Legal &amp; Regulatory team</inlineHelpText>
+    <label>Legal &amp; Regulatory</label>
+    <type>Checkbox</type>
+</CustomField>

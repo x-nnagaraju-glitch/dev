@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_Date_Time_Updated__c</fullName>
+    <description>CRM-276: It stores Last modified date for Lost &amp; Found record.</description>
+    <formula>LastModifiedDate</formula>
+    <label>Date/Time Updated</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>DateTime</type>
+</CustomField>

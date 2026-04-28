@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_Kwnoledge_LnR_FlowOrchestrationWorkItem</fullName>
+    <filterScope>Queue</filterScope>
+    <label>Legal &amp; Regulatory Knowledge</label>
+    <queue>ZX_Knowledge_LnR</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

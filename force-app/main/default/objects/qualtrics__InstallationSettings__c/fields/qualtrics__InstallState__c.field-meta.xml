@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>qualtrics__InstallState__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Used to hold a JSON string representing the state of the install - used by the front end to persist what installation steps have been completed.</description>
+    <encryptionScheme>None</encryptionScheme>
+    <label>Install State</label>
+    <length>10240</length>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>10</visibleLines>
+</CustomField>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Case_Id_Qualtrics__c</fullName>
+    <externalId>false</externalId>
+    <formula>SUBSTITUTE( ZX_Survey_Link__c , $Setup.Zoox_Setting__c.Base_Survey_URL__c, &apos;&apos;)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Case Id Qualtrics</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

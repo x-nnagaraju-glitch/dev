@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Post_Support_Surveys</fullName>
+    <columns>NAME</columns>
+    <columns>CREATED_DATE</columns>
+    <columns>ZX_Survey_Link__c</columns>
+    <columns>ZX_Survey_ID__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>ZX_Recordtype_Name__c</field>
+        <operation>equals</operation>
+        <value>Post Support</value>
+    </filters>
+    <filters>
+        <field>ZX_Is_Chat_Survey__c</field>
+        <operation>equals</operation>
+        <value>0</value>
+    </filters>
+    <label>Post Support Surveys</label>
+</ListView>

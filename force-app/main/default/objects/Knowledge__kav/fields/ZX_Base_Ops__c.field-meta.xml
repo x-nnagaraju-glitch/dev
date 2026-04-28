@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_Base_Ops__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>INC0627272
+This field is selected by KB Creator if they want to get it approved by LOB.</description>
+    <inlineHelpText>To seek approval from Base Ops LOB</inlineHelpText>
+    <label>Base Ops</label>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_Ready_For_Internal_Review__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>INC0627272
+This field is used by KB Creator to submit for internal review.</description>
+    <inlineHelpText>Submit for internal review feedback before submitting for formal approval</inlineHelpText>
+    <label>Ready For Internal Review</label>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All_Promotion</fullName>
+    <columns>Name</columns>
+    <columns>IsActive</columns>
+    <columns>PromotionCode</columns>
+    <columns>LoyaltyProgram</columns>
+    <columns>Campaign</columns>
+    <columns>StartDate</columns>
+    <columns>EndDate</columns>
+    <columns>CreatedBy</columns>
+    <columns>LoyaltyPromotionType</columns>
+    <columns>FulfillmentAction</columns>
+    <filterScope>Everything</filterScope>
+    <label>All Promotions</label>
+</ListView>

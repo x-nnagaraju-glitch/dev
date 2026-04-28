@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_Issue_Type__c</fullName>
+    <label>Issue Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>General</fullName>
+                <default>false</default>
+                <label>General</label>
+            </value>
+            <value>
+                <fullName>Live Ride Issues</fullName>
+                <default>false</default>
+                <label>Live Ride Issues</label>
+            </value>
+            <value>
+                <fullName>Account and App Issues</fullName>
+                <default>false</default>
+                <label>Account and App Issues</label>
+            </value>
+            <value>
+                <fullName>Driving Comfort</fullName>
+                <default>false</default>
+                <label>Driving Comfort</label>
+            </value>
+            <value>
+                <fullName>Accessibility</fullName>
+                <default>false</default>
+                <label>Accessibility</label>
+            </value>
+            <value>
+                <fullName>Incidents</fullName>
+                <default>false</default>
+                <label>Incidents</label>
+            </value>
+            <value>
+                <fullName>CPUC Complaint</fullName>
+                <default>false</default>
+                <label>CPUC Complaint</label>
+            </value>
+            <value>
+                <fullName>Others</fullName>
+                <default>false</default>
+                <label>Others</label>
+            </value>
+            <value>
+                <fullName>Testing &amp; Training</fullName>
+                <default>false</default>
+                <label>Testing &amp; Training</label>
+            </value>
+            <value>
+                <fullName>Account Management</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Account Management</label>
+            </value>
+            <value>
+                <fullName>Emergency</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Emergency</label>
+            </value>
+            <value>
+                <fullName>Help with a trip</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Help with a trip</label>
+            </value>
+            <value>
+                <fullName>Spam</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Spam</label>
+            </value>
+            <value>
+                <fullName>Testing, Training, Checks &amp; Others</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Testing, Training, Checks &amp; Others</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

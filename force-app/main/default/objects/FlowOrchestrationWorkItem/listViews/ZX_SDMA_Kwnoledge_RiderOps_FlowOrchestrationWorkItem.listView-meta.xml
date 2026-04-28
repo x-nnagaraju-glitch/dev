@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_SDMA_Kwnoledge_RiderOps_FlowOrchestrationWorkItem</fullName>
+    <filterScope>Queue</filterScope>
+    <label>SDMA RiderOps</label>
+    <queue>ZX_SDMA_Knowledge_RiderOps</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

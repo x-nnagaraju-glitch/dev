@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_Access_Group__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>CRM-899: It stores Access Group related to this record.</description>
+    <label>Access Group</label>
+    <referenceTo>ZX_Access_Group__c</referenceTo>
+    <relationshipLabel>User Access Groups</relationshipLabel>
+    <relationshipName>User_Access_Groups</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

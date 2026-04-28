@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Test_Final_Approver_FlowOrchestrationWorkItem</fullName>
+    <filterScope>Queue</filterScope>
+    <label>Test Final Approver</label>
+    <queue>Test_Final_Approver</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

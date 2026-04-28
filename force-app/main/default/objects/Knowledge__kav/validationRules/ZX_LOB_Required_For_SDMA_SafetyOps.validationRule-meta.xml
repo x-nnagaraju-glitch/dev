@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_LOB_Required_For_SDMA_SafetyOps</fullName>
+    <active>true</active>
+    <description>LOB selection is required for SDMA and Safety Ops</description>
+    <errorConditionFormula>AND(
+  /* --- Trigger Condition: SDMA or Safety is checked --- */
+  OR(
+    ZX_SDMA__c, 
+    ZX_Safety_Ops__c
+  ),
+
+  /* --- Error Condition: AND none of the LOBs are checked --- */
+  NOT(
+    OR(
+      ZX_Mission_Control__c,
+      ZX_RiderOps__c,
+      ZX_TeleOps__c,
+      ZX_Fleet_Response__c,
+      ZX_Mission_Readiness__c,
+      ZX_Base_Ops__c
+    )
+  )
+)</errorConditionFormula>
+    <errorMessage>You must select at least one LOB (Line of Business) checkbox when SDMA or SafetyOps is selected.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_Reporter_Name__c</fullName>
+    <description>CRM-630: It stamps value for Reporter Name field from Lost &amp; Found Object.</description>
+    <externalId>false</externalId>
+    <formula>ZX_Lost_And_Found__r.ZX_Reporter_Name__c</formula>
+    <label>Reporter Name</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

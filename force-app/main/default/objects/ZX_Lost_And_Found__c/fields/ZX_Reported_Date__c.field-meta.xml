@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_Reported_Date__c</fullName>
+    <description>CRM-630: It stores reported date for Lost and Found item.</description>
+    <encryptionScheme>None</encryptionScheme>
+    <label>Reported Date</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>DateTime</type>
+</CustomField>

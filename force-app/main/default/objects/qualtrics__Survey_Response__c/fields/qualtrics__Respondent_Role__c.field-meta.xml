@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>qualtrics__Respondent_Role__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Respondent Role</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>I am the sole decision maker</fullName>
+                <default>false</default>
+                <label>I am the sole decision maker</label>
+            </value>
+            <value>
+                <fullName>I am a major influencer</fullName>
+                <default>false</default>
+                <label>I am a major influencer</label>
+            </value>
+            <value>
+                <fullName>I participate with others in making these decisions</fullName>
+                <default>false</default>
+                <label>I participate with others in making these decisions</label>
+            </value>
+            <value>
+                <fullName>I have little or no role in these decisions</fullName>
+                <default>false</default>
+                <label>I have little or no role in these decisions</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

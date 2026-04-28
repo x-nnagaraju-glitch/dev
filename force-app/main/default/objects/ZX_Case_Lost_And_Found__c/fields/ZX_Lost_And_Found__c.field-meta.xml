@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_Lost_And_Found__c</fullName>
+    <description>CRM-630: It is an Master Detail relationship field with Lost &amp; Found Object.</description>
+    <label>Lost And Found</label>
+    <referenceTo>ZX_Lost_And_Found__c</referenceTo>
+    <relationshipLabel>Lost &amp; Found Cases</relationshipLabel>
+    <relationshipName>Lost_And_Found_Cases</relationshipName>
+    <relationshipOrder>0</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <trackTrending>false</trackTrending>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>false</writeRequiresMasterRead>
+</CustomField>

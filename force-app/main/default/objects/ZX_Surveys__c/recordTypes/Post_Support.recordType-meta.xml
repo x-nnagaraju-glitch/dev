@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Post_Support</fullName>
+    <active>true</active>
+    <description>Stores all surveys related to post support cases</description>
+    <label>Post Support</label>
+</RecordType>

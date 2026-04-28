@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Zoox_Support</fullName>
+    <active>true</active>
+    <businessProcess>Case without Closed</businessProcess>
+    <label>Zoox Support</label>
+    <picklistValues>
+        <picklist>Origin</picklist>
+        <values>
+            <fullName>Chat</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Phone</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Web</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Priority</picklist>
+        <values>
+            <fullName>High</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Low</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Medium</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Reason</picklist>
+        <values>
+            <fullName>Complex functionality</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Existing problem</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Instructions not clear</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New problem</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>User didn%27t attend training</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type</picklist>
+        <values>
+            <fullName>Complaint Form Submission</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Feedback Form Submission</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lost and Found Form Submission</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ZX_Case_Team__c</picklist>
+        <values>
+            <fullName>Enhanced Chat Team</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General Support</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Hello Support</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ZX_Complaint_Category__c</picklist>
+        <values>
+            <fullName>Accessibility %28general%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Service</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pickup or Dropoff</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Safety</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wheelchair Accessible Vehicle %28availability%29</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ZX_Direction__c</picklist>
+        <values>
+            <fullName>Inbound</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outbound</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ZX_Issue_Sub_Type__c</picklist>
+        <values>
+            <fullName>Access issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Accessibility %28features%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Accidental REMG%2FBOX</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>App issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Banned Riders</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cancellations %28Zoox initiated%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cancellations %28rider requested%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Careers Inquiry</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Community Inquiry</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Service</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Damage Management</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dirty robotaxi</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Door issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>End of ride - off nominal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Feedback</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Foldable wheelchair request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Harsh braking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Headrest</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hesitation or stop-and-go</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Incident Response Protocol %28IRP%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Jerky steering</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Law enforcement interaction %28LEO%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Legal Inquiry</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lost item</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Make Good %28P1%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Motion sickness</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non-English language support</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Others%2C please specify%3A</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PUDO Location%2FService Area</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Payments - general</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Payments - refund</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pick up%2FDrop off %28PuDo%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Press Inquiry</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Public interaction %28P1%2FP2%2C e%2Eg%2E bad actor%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rider no show</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rider reported emergency</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Right to be forgotten</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Route issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Safety</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Seat Belt Pre-tensioning Issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Seatbelt escalations</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service Question</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service Status</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Simultaneous ingress%2Fegress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Spam</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Speed%3A too fast</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Speed%3A too slow</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Start of ride - off nominal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Support for deaf or hard of hearing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Support for visually impaired riders</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Suspension Strike</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Test Fleet</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Testing %28R%26D%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Touchscreen issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unable to locate vehicle</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WAV %28wheelchair accessible vehicle%29 Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wait time%2FETA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Waitlist</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wheelchair Accessible Vehicle availability</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ZIP</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ZX_Issue_Type__c</picklist>
+        <values>
+            <fullName>Accessibility</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Account and App Issues</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CPUC Complaint</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Driving Comfort</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Incidents</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Live Ride Issues</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Others</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Testing %26 Training</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ZX_Location__c</picklist>
+        <values>
+            <fullName>Atlanta</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Austin</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Foster City</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Future Cities</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Las Vegas</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Los Angeles</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Miami</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>San Francisco</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Seattle</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

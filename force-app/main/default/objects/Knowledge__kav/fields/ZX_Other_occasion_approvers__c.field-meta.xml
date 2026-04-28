@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_Other_occasion_approvers__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>To seek approval from Other occasion approvers</inlineHelpText>
+    <label>Other occasion approvers</label>
+    <type>Checkbox</type>
+</CustomField>

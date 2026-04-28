@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_Published__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>INC0627272
+This field is auto updated once KB Creator receives all approvals and published the KB.</description>
+    <inlineHelpText>Auto updated to true once KB Creator receives all approvals and published the KB</inlineHelpText>
+    <label>Published</label>
+    <type>Checkbox</type>
+</CustomField>

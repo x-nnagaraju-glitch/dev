@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_SDMA__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>To seek approval from SDMA team</inlineHelpText>
+    <label>SDMA</label>
+    <type>Checkbox</type>
+</CustomField>

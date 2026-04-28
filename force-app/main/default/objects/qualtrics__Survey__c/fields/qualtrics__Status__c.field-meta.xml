@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>qualtrics__Status__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Status</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Placeholder Created</fullName>
+                <default>true</default>
+                <label>Placeholder Created</label>
+            </value>
+            <value>
+                <fullName>New</fullName>
+                <default>false</default>
+                <label>New</label>
+            </value>
+            <value>
+                <fullName>Test New</fullName>
+                <default>false</default>
+                <label>Test New</label>
+            </value>
+            <value>
+                <fullName>Waiting</fullName>
+                <default>false</default>
+                <label>Waiting</label>
+            </value>
+            <value>
+                <fullName>Test Waiting</fullName>
+                <default>false</default>
+                <label>Test Waiting</label>
+            </value>
+            <value>
+                <fullName>Panel Created</fullName>
+                <default>false</default>
+                <label>Panel Created</label>
+            </value>
+            <value>
+                <fullName>Test Panel Created</fullName>
+                <default>false</default>
+                <label>Test Panel Created</label>
+            </value>
+            <value>
+                <fullName>Edit Survey</fullName>
+                <default>false</default>
+                <label>Edit Survey</label>
+            </value>
+            <value>
+                <fullName>Edit Response Mappings</fullName>
+                <default>false</default>
+                <label>Edit Response Mappings</label>
+            </value>
+            <value>
+                <fullName>Message</fullName>
+                <default>false</default>
+                <label>Message</label>
+            </value>
+            <value>
+                <fullName>Sent</fullName>
+                <default>false</default>
+                <label>Sent</label>
+            </value>
+            <value>
+                <fullName>Test Sent</fullName>
+                <default>false</default>
+                <label>Test Sent</label>
+            </value>
+            <value>
+                <fullName>Error</fullName>
+                <default>false</default>
+                <label>Error</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

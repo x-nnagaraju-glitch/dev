@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Mission_ID__c</fullName>
+    <externalId>false</externalId>
+    <formula>HYPERLINK(&apos;/lightning/r/Ride_History__c/&apos; &amp; Ride_History__c &amp; &apos;/view&apos;, Ride_History__r.ZX_Mission_ID__c, &apos;_self&apos;)</formula>
+    <label>Mission ID</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

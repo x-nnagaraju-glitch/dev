@@ -1,0 +1,772 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_Issue_Sub_Type__c</fullName>
+    <label>Issue Sub Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>ZX_Issue_Type__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Harsh braking</fullName>
+                <default>false</default>
+                <label>Harsh braking</label>
+            </value>
+            <value>
+                <fullName>Hesitation or stop-and-go</fullName>
+                <default>false</default>
+                <label>Hesitation or stop-and-go</label>
+            </value>
+            <value>
+                <fullName>Jerky steering</fullName>
+                <default>false</default>
+                <label>Jerky steering</label>
+            </value>
+            <value>
+                <fullName>Seat Belt Pre-tensioning Issue</fullName>
+                <default>false</default>
+                <label>Seat Belt Pre-tensioning Issue</label>
+            </value>
+            <value>
+                <fullName>Speed: too slow</fullName>
+                <default>false</default>
+                <label>Speed: too slow</label>
+            </value>
+            <value>
+                <fullName>Speed: too fast</fullName>
+                <default>false</default>
+                <label>Speed: too fast</label>
+            </value>
+            <value>
+                <fullName>WAV (wheelchair accessible vehicle) Request</fullName>
+                <default>false</default>
+                <label>WAV (wheelchair accessible vehicle) Request</label>
+            </value>
+            <value>
+                <fullName>Support for deaf or hard of hearing</fullName>
+                <default>false</default>
+                <label>Support for deaf or hard of hearing</label>
+            </value>
+            <value>
+                <fullName>Support for visually impaired riders</fullName>
+                <default>false</default>
+                <label>Support for visually impaired riders</label>
+            </value>
+            <value>
+                <fullName>Safety</fullName>
+                <default>false</default>
+                <label>Safety</label>
+            </value>
+            <value>
+                <fullName>Pick up/Drop off (PuDo)</fullName>
+                <default>false</default>
+                <label>Pick up/Drop off (PuDo)</label>
+            </value>
+            <value>
+                <fullName>Customer Service</fullName>
+                <default>false</default>
+                <label>Customer Service</label>
+            </value>
+            <value>
+                <fullName>Accessibility (features)</fullName>
+                <default>false</default>
+                <label>Accessibility (features)</label>
+            </value>
+            <value>
+                <fullName>Wheelchair Accessible Vehicle availability</fullName>
+                <default>false</default>
+                <label>Wheelchair Accessible Vehicle availability</label>
+            </value>
+            <value>
+                <fullName>Service Question</fullName>
+                <default>false</default>
+                <label>Service Question</label>
+            </value>
+            <value>
+                <fullName>Service Status</fullName>
+                <default>false</default>
+                <label>Service Status</label>
+            </value>
+            <value>
+                <fullName>Test Fleet</fullName>
+                <default>false</default>
+                <label>Test Fleet</label>
+            </value>
+            <value>
+                <fullName>Press Inquiry</fullName>
+                <default>false</default>
+                <label>Press Inquiry</label>
+            </value>
+            <value>
+                <fullName>Legal Inquiry</fullName>
+                <default>false</default>
+                <label>Legal Inquiry</label>
+            </value>
+            <value>
+                <fullName>Careers Inquiry</fullName>
+                <default>false</default>
+                <label>Careers Inquiry</label>
+            </value>
+            <value>
+                <fullName>Community Inquiry</fullName>
+                <default>false</default>
+                <label>Community Inquiry</label>
+            </value>
+            <value>
+                <fullName>Feedback</fullName>
+                <default>false</default>
+                <label>Feedback</label>
+            </value>
+            <value>
+                <fullName>Touchscreen issue</fullName>
+                <default>false</default>
+                <label>Touchscreen issue</label>
+            </value>
+            <value>
+                <fullName>Cancellations (rider requested)</fullName>
+                <default>false</default>
+                <label>Cancellations (rider requested)</label>
+            </value>
+            <value>
+                <fullName>Cancellations (Zoox initiated)</fullName>
+                <default>false</default>
+                <label>Cancellations (Zoox initiated)</label>
+            </value>
+            <value>
+                <fullName>Unable to locate vehicle</fullName>
+                <default>false</default>
+                <label>Unable to locate vehicle</label>
+            </value>
+            <value>
+                <fullName>Dirty robotaxi</fullName>
+                <default>false</default>
+                <label>Dirty robotaxi</label>
+            </value>
+            <value>
+                <fullName>Route issue</fullName>
+                <default>false</default>
+                <label>Route issue</label>
+            </value>
+            <value>
+                <fullName>Lost item</fullName>
+                <default>false</default>
+                <label>Lost item</label>
+            </value>
+            <value>
+                <fullName>Door issue</fullName>
+                <default>false</default>
+                <label>Door issue</label>
+            </value>
+            <value>
+                <fullName>Rider no show</fullName>
+                <default>false</default>
+                <label>Rider no show</label>
+            </value>
+            <value>
+                <fullName>Seatbelt escalations</fullName>
+                <default>false</default>
+                <label>Seatbelt escalations</label>
+            </value>
+            <value>
+                <fullName>Start of ride - off nominal</fullName>
+                <default>false</default>
+                <label>Start of ride - off nominal</label>
+            </value>
+            <value>
+                <fullName>End of ride - off nominal</fullName>
+                <default>false</default>
+                <label>End of ride - off nominal</label>
+            </value>
+            <value>
+                <fullName>Simultaneous ingress/egress</fullName>
+                <default>false</default>
+                <label>Simultaneous ingress/egress</label>
+            </value>
+            <value>
+                <fullName>Access issue</fullName>
+                <default>false</default>
+                <label>Access issue</label>
+            </value>
+            <value>
+                <fullName>App issue</fullName>
+                <default>false</default>
+                <label>App issue</label>
+            </value>
+            <value>
+                <fullName>Payments - general</fullName>
+                <default>false</default>
+                <label>Payments - general</label>
+            </value>
+            <value>
+                <fullName>Payments - refund</fullName>
+                <default>false</default>
+                <label>Payments - refund</label>
+            </value>
+            <value>
+                <fullName>Right to be forgotten</fullName>
+                <default>false</default>
+                <label>Right to be forgotten</label>
+            </value>
+            <value>
+                <fullName>Waitlist</fullName>
+                <default>false</default>
+                <label>Waitlist</label>
+            </value>
+            <value>
+                <fullName>Headrest</fullName>
+                <default>false</default>
+                <label>Headrest</label>
+            </value>
+            <value>
+                <fullName>Motion sickness</fullName>
+                <default>false</default>
+                <label>Motion sickness</label>
+            </value>
+            <value>
+                <fullName>Foldable wheelchair request</fullName>
+                <default>false</default>
+                <label>Foldable wheelchair request</label>
+            </value>
+            <value>
+                <fullName>Non-English language support</fullName>
+                <default>false</default>
+                <label>Non-English language support</label>
+            </value>
+            <value>
+                <fullName>Testing (R&amp;D)</fullName>
+                <default>false</default>
+                <label>Testing (R&amp;D)</label>
+            </value>
+            <value>
+                <fullName>ZIP</fullName>
+                <default>false</default>
+                <label>ZIP</label>
+            </value>
+            <value>
+                <fullName>Make Good (P1)</fullName>
+                <default>false</default>
+                <label>Make Good (P1)</label>
+            </value>
+            <value>
+                <fullName>Spam</fullName>
+                <default>false</default>
+                <label>Spam</label>
+            </value>
+            <value>
+                <fullName>Rider reported emergency</fullName>
+                <default>false</default>
+                <label>Rider reported emergency</label>
+            </value>
+            <value>
+                <fullName>Incident Response Protocol (IRP)</fullName>
+                <default>false</default>
+                <label>Incident Response Protocol (IRP)</label>
+            </value>
+            <value>
+                <fullName>Public interaction (P1/P2, e.g. bad actor)</fullName>
+                <default>false</default>
+                <label>Public interaction (P1/P2, e.g. bad actor)</label>
+            </value>
+            <value>
+                <fullName>Law enforcement interaction (LEO)</fullName>
+                <default>false</default>
+                <label>Law enforcement interaction (LEO)</label>
+            </value>
+            <value>
+                <fullName>Others, please specify:</fullName>
+                <default>false</default>
+                <label>Others, please specify:</label>
+            </value>
+            <value>
+                <fullName>PUDO Location/Service Area</fullName>
+                <default>false</default>
+                <label>PUDO Location/Service Area</label>
+            </value>
+            <value>
+                <fullName>Wait time/ETA</fullName>
+                <default>false</default>
+                <label>Wait time/ETA</label>
+            </value>
+            <value>
+                <fullName>Accidental REMG/BOX</fullName>
+                <default>false</default>
+                <label>Accidental REMG/BOX</label>
+            </value>
+            <value>
+                <fullName>Rider no show (Could not reach rider)</fullName>
+                <default>false</default>
+                <label>Rider no show (Could not reach Rider)</label>
+            </value>
+            <value>
+                <fullName>Make Good (P2)</fullName>
+                <default>false</default>
+                <label>Make Good (P2)</label>
+            </value>
+            <value>
+                <fullName>Make Good (P0)</fullName>
+                <default>false</default>
+                <label>Make Good (P0)</label>
+            </value>
+            <value>
+                <fullName>Public interaction (P3/P4)</fullName>
+                <default>false</default>
+                <label>Public interaction (P3/P4)</label>
+            </value>
+            <value>
+                <fullName>Banned Riders</fullName>
+                <default>false</default>
+                <label>Banned Riders</label>
+            </value>
+            <value>
+                <fullName>Damage Management</fullName>
+                <default>false</default>
+                <label>Damage Management</label>
+            </value>
+            <value>
+                <fullName>Suspension Strike</fullName>
+                <default>false</default>
+                <label>Suspension Strike</label>
+            </value>
+            <value>
+                <fullName>Accelerating too quickly</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Accelerating too quickly</label>
+            </value>
+            <value>
+                <fullName>Accelerating too slowly</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Accelerating too slowly</label>
+            </value>
+            <value>
+                <fullName>Access Group</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Access Group</label>
+            </value>
+            <value>
+                <fullName>Account Information</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Account Information</label>
+            </value>
+            <value>
+                <fullName>Account Settings</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Account Settings</label>
+            </value>
+            <value>
+                <fullName>App Issues</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>App Issues</label>
+            </value>
+            <value>
+                <fullName>BOX Information</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>BOX Information</label>
+            </value>
+            <value>
+                <fullName>BOX Touchscreen Issues</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>BOX Touchscreen Issues</label>
+            </value>
+            <value>
+                <fullName>Bad Actors Interfering Service</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Bad Actors Interfering Service</label>
+            </value>
+            <value>
+                <fullName>Braking for no reason</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Braking for no reason</label>
+            </value>
+            <value>
+                <fullName>Cabin Cleanliness</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Cabin Cleanliness</label>
+            </value>
+            <value>
+                <fullName>Cancellations</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Cancellations</label>
+            </value>
+            <value>
+                <fullName>Can’t get to vehicle</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Can’t get to vehicle</label>
+            </value>
+            <value>
+                <fullName>Can’t sign in or request a trip</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Can’t sign in or request a trip</label>
+            </value>
+            <value>
+                <fullName>Delayed Start of Ride</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Delayed Start of Ride</label>
+            </value>
+            <value>
+                <fullName>Doors wouldn&apos;t close</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Doors wouldn&apos;t close</label>
+            </value>
+            <value>
+                <fullName>End of ride check</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>End of ride check</label>
+            </value>
+            <value>
+                <fullName>General Inquiry (E.g., Rider Asking About Wait time or new features)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>General Inquiry (E.g., Rider Asking About Wait time or new features)</label>
+            </value>
+            <value>
+                <fullName>I felt motion sick</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>I felt motion sick</label>
+            </value>
+            <value>
+                <fullName>Interactions with vulnerable road users</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Interactions with vulnerable road users</label>
+            </value>
+            <value>
+                <fullName>Item Left Behind</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Item Left Behind</label>
+            </value>
+            <value>
+                <fullName>Law enforcement Interaction</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Law enforcement Interaction</label>
+            </value>
+            <value>
+                <fullName>Non-English Support</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Non-English Support</label>
+            </value>
+            <value>
+                <fullName>Payment</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Payment</label>
+            </value>
+            <value>
+                <fullName>Ride Emergency</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Ride Emergency</label>
+            </value>
+            <value>
+                <fullName>Rider no show (Connected with Rider)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Rider no show (Connected with Rider)</label>
+            </value>
+            <value>
+                <fullName>Route Change/Issues</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Route Change/Issues</label>
+            </value>
+            <value>
+                <fullName>Seat Belt Escalation</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Seat Belt Escalation</label>
+            </value>
+            <value>
+                <fullName>Start of ride check</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Start of ride check</label>
+            </value>
+            <value>
+                <fullName>Testing/Training</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Testing/Training</label>
+            </value>
+            <value>
+                <fullName>Two way audio</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Two way audio</label>
+            </value>
+            <value>
+                <fullName>Zoox is blocking my property</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Zoox is blocking my property</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Live Ride Issues</controllingFieldValue>
+            <valueName>Touchscreen issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Live Ride Issues</controllingFieldValue>
+            <valueName>Cancellations (rider requested)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Live Ride Issues</controllingFieldValue>
+            <valueName>Cancellations (Zoox initiated)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Live Ride Issues</controllingFieldValue>
+            <valueName>Unable to locate vehicle</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Live Ride Issues</controllingFieldValue>
+            <valueName>Dirty robotaxi</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Live Ride Issues</controllingFieldValue>
+            <valueName>Route issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Live Ride Issues</controllingFieldValue>
+            <valueName>Lost item</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Live Ride Issues</controllingFieldValue>
+            <valueName>Door issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Live Ride Issues</controllingFieldValue>
+            <valueName>Rider no show</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Live Ride Issues</controllingFieldValue>
+            <valueName>Seatbelt escalations</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Live Ride Issues</controllingFieldValue>
+            <valueName>Start of ride - off nominal</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Live Ride Issues</controllingFieldValue>
+            <valueName>End of ride - off nominal</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Live Ride Issues</controllingFieldValue>
+            <valueName>Simultaneous ingress/egress</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Live Ride Issues</controllingFieldValue>
+            <valueName>Wait time/ETA</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Live Ride Issues</controllingFieldValue>
+            <valueName>Accidental REMG/BOX</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>General</controllingFieldValue>
+            <valueName>Service Question</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>General</controllingFieldValue>
+            <valueName>Service Status</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>General</controllingFieldValue>
+            <valueName>Test Fleet</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>General</controllingFieldValue>
+            <valueName>Press Inquiry</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>General</controllingFieldValue>
+            <valueName>Legal Inquiry</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>General</controllingFieldValue>
+            <valueName>Careers Inquiry</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>General</controllingFieldValue>
+            <valueName>Community Inquiry</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>General</controllingFieldValue>
+            <valueName>Feedback</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>General</controllingFieldValue>
+            <valueName>PUDO Location/Service Area</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account and App Issues</controllingFieldValue>
+            <valueName>Access issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account and App Issues</controllingFieldValue>
+            <valueName>App issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account and App Issues</controllingFieldValue>
+            <valueName>Payments - general</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account and App Issues</controllingFieldValue>
+            <valueName>Payments - refund</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account and App Issues</controllingFieldValue>
+            <valueName>Right to be forgotten</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account and App Issues</controllingFieldValue>
+            <valueName>Waitlist</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account and App Issues</controllingFieldValue>
+            <valueName>Banned Riders</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account and App Issues</controllingFieldValue>
+            <valueName>Damage Management</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account and App Issues</controllingFieldValue>
+            <valueName>Suspension Strike</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Testing &amp; Training</controllingFieldValue>
+            <valueName>Testing (R&amp;D)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Testing &amp; Training</controllingFieldValue>
+            <valueName>ZIP</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Incidents</controllingFieldValue>
+            <valueName>Rider reported emergency</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Incidents</controllingFieldValue>
+            <valueName>Incident Response Protocol (IRP)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Incidents</controllingFieldValue>
+            <valueName>Public interaction (P1/P2, e.g. bad actor)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Incidents</controllingFieldValue>
+            <valueName>Law enforcement interaction (LEO)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Driving Comfort</controllingFieldValue>
+            <valueName>Harsh braking</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Driving Comfort</controllingFieldValue>
+            <valueName>Hesitation or stop-and-go</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Driving Comfort</controllingFieldValue>
+            <valueName>Jerky steering</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Driving Comfort</controllingFieldValue>
+            <valueName>Seat Belt Pre-tensioning Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Driving Comfort</controllingFieldValue>
+            <valueName>Speed: too slow</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Driving Comfort</controllingFieldValue>
+            <valueName>Speed: too fast</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Driving Comfort</controllingFieldValue>
+            <valueName>Headrest</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Driving Comfort</controllingFieldValue>
+            <valueName>Motion sickness</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Driving Comfort</controllingFieldValue>
+            <controllingFieldValue>Accessibility</controllingFieldValue>
+            <controllingFieldValue>CPUC Complaint</controllingFieldValue>
+            <controllingFieldValue>Others</controllingFieldValue>
+            <valueName>Others, please specify:</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessibility</controllingFieldValue>
+            <valueName>WAV (wheelchair accessible vehicle) Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessibility</controllingFieldValue>
+            <valueName>Support for deaf or hard of hearing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessibility</controllingFieldValue>
+            <valueName>Support for visually impaired riders</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessibility</controllingFieldValue>
+            <valueName>Foldable wheelchair request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessibility</controllingFieldValue>
+            <valueName>Non-English language support</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CPUC Complaint</controllingFieldValue>
+            <valueName>Safety</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CPUC Complaint</controllingFieldValue>
+            <valueName>Pick up/Drop off (PuDo)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CPUC Complaint</controllingFieldValue>
+            <valueName>Customer Service</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CPUC Complaint</controllingFieldValue>
+            <valueName>Accessibility (features)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CPUC Complaint</controllingFieldValue>
+            <valueName>Wheelchair Accessible Vehicle availability</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Others</controllingFieldValue>
+            <valueName>Make Good (P1)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Others</controllingFieldValue>
+            <valueName>Spam</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

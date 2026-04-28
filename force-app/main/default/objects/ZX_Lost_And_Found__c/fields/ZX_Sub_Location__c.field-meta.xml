@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_Sub_Location__c</fullName>
+    <description>CRM-276: It stores the sub location for Lost &amp; Found Item.</description>
+    <label>Sub Location</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Kiosk</fullName>
+                <default>false</default>
+                <label>Kiosk</label>
+            </value>
+            <value>
+                <fullName>Security</fullName>
+                <default>false</default>
+                <label>Security</label>
+            </value>
+            <value>
+                <fullName>L&amp;F Storage</fullName>
+                <default>false</default>
+                <label>L&amp;F Storage</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

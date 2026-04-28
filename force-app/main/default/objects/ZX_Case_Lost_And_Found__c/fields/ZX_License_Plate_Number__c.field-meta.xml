@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_License_Plate_Number__c</fullName>
+    <description>CRM-630: It stamps value for License Plate Number field form Lost &amp; Found Object.</description>
+    <externalId>false</externalId>
+    <formula>ZX_Lost_And_Found__r.ZX_License_Plate_Number__c</formula>
+    <label>License Plate Number</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_Case_Owner_Nickname__c</fullName>
+    <description>It captures the case Owners name.</description>
+    <externalId>false</externalId>
+    <formula>IF( NOT(ISBLANK(Owner:User.CommunityNickname)), Owner:User.CommunityNickname, Owner:User.FirstName)</formula>
+    <label>Case Owner Nickname</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

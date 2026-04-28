@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_Is_Submitted_for_Approval__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>INC0627272
+This field is auto updated once KB Creator submits for approval.</description>
+    <label>Is Submitted For Approval</label>
+    <type>Checkbox</type>
+</CustomField>

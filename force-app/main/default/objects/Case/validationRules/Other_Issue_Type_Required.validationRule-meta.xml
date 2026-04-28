@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Other_Issue_Type_Required</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    ISPICKVAL(ZX_Issue_Sub_Type__c, &quot;Others, please specify:&quot;),
+    ISBLANK(ZX_Other_Issue_Type__c)
+)</errorConditionFormula>
+    <errorDisplayField>ZX_Other_Issue_Type__c</errorDisplayField>
+    <errorMessage>Please provide justification for other.</errorMessage>
+</ValidationRule>

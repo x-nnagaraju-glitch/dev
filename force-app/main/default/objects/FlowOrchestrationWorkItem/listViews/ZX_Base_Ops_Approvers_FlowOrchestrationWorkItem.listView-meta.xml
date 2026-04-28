@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_Base_Ops_Approvers_FlowOrchestrationWorkItem</fullName>
+    <filterScope>Queue</filterScope>
+    <label>Base Ops Approvers</label>
+    <queue>ZX_Base_Ops_Approvers</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

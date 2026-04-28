@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZX_Access_Group_Ids__c</fullName>
+    <description>CRM-899: It stores the list of Access Group Ids related to this rider</description>
+    <encryptionScheme>None</encryptionScheme>
+    <label>Access Group Ids</label>
+    <length>131072</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>
